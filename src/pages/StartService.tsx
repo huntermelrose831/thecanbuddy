@@ -1,23 +1,15 @@
 import { useEffect } from "react";
 import { Loader2, CheckCircle2 } from "lucide-react";
 
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
 const JOBATORY_URL = "https://thecanbuddy.jobatory.com/home";
 const REDIRECT_DELAY_MS = 1500;
 
-// Intermediate page: lets our site register the "Start Service" conversion
-// (e.g. for Google Ads) before handing the customer off to Jobatory to book.
+// Intermediate page: hands the customer off to Jobatory to book.
+// The Google Ads conversion is now tracked natively by Jobatory
+// (via its "Google Ads conversion label" setting) once a booking
+// actually completes, instead of firing here on intent.
 const StartService = () => {
   useEffect(() => {
-    window.gtag?.("event", "conversion", {
-      send_to: "AW-18570065158/5a4nCKu00rYdEIbq8pZF",
-    });
-
     const timer = setTimeout(() => {
       window.location.replace(JOBATORY_URL);
     }, REDIRECT_DELAY_MS);
