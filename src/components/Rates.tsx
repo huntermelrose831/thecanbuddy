@@ -96,6 +96,20 @@ const Rates = () => {
           </p>
         </div>
 
+        <div className="max-w-2xl mx-auto mb-10 bg-green-50 border-2 border-green-300 rounded-xl px-6 py-4 text-center shadow-soft">
+          <p className="text-green-800 font-bold text-lg">
+            New Customers: Your 3rd Can Cleaned Free on Your First Service
+          </p>
+          <p className="text-green-700 text-sm mt-1">
+            Use code{" "}
+            <span className="font-extrabold tracking-wide">
+              THIRDCANFREE
+            </span>{" "}
+            at checkout. Limited to the first 10 new customers — first
+            cleaning only, regular pricing applies after.
+          </p>
+        </div>
+
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
           {plans.map((plan, index) => (
             <Card
@@ -164,7 +178,11 @@ const Rates = () => {
         <div className="mt-12 text-center space-y-4">
           <p className="text-muted-foreground text-lg">
             Additional cans:{" "}
-            <span className="text-accent font-extrabold">$10.00 each</span>
+            <span className="text-accent font-extrabold">$10.00 each</span>{" "}
+            <span className="text-sm">
+              (new customers: 3rd can free on first visit with code
+              THIRDCANFREE)
+            </span>
           </p>
 
           <Card className="max-w-xl mx-auto p-6 bg-ocean-light/10 border border-accent/30">

@@ -122,6 +122,13 @@ const Hero = () => {
         >
           {/* Main Content */}
           <div className="text-center space-y-6 sm:space-y-8 md:space-y-10">
+            {/* Promo Badge */}
+            <motion.div variants={itemVariants} className="flex justify-center">
+              <span className="inline-block bg-white/80 backdrop-blur-sm border border-accent/40 text-primary text-sm font-semibold px-4 py-1.5 rounded-full shadow-sm">
+                New customers: 3rd can free — code THIRDCANFREE
+              </span>
+            </motion.div>
+
             {/* Heading with Enhanced Typography */}
             <motion.h1
               variants={itemVariants}

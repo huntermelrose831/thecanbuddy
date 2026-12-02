@@ -31,6 +31,11 @@ const FAQ = () => {
         "No harsh chemicals needed! Our high-pressure, 200° hot water system effectively eliminates bacteria, odors, and grime using heat and pressure, making it safe for your family and the environment. We even leave your cans smelling good with a lemon scent!",
     },
     {
+      question: "How does the THIRDCANFREE promo work?",
+      answer:
+        "New customers with 3 or more cans get their 3rd can cleaned free on their first visit — just enter code THIRDCANFREE when booking. This offer is limited to the first 10 new customers and applies to your first cleaning only; regular additional-can pricing ($10 each) applies on future visits.",
+    },
+    {
       question: "Can I clean multiple bins?",
       answer:
         "Absolutely! Our base pricing includes your first two bins, and additional bins are just $10 each. Perfect for homes or businesses with multiple trash or recycling containers.",
